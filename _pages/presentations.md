@@ -26,5 +26,5 @@ _Journée des doctorants_ · LIRMM, Montpellier, France · January 2026
 
 ## Posters
 
-- **Noisy Leakage Resilience without the Field-Size Loss** 🏆 **([Best Poster Award](https://lercier.pages.math.cnrs.fr/pqc-workshop-2026/fr.html))**  [\[ pdf \]](/assets/pdf/pqc2026_poster.pdf)  
+- **Noisy Leakage Resilience without the Field-Size Loss** 🏆 **([Best Poster Award](https://lercier.pages.math.cnrs.fr/pqc-workshop-2026/fr.html))**  [\[ pdf \]](/assets/pdf/pqc_poster.pdf)  
 _PQC 2026, European Cyber Week_ · Rennes, France · November 2026 
